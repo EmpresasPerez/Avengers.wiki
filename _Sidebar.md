@@ -1,5 +1,6 @@
-# Header
+# [Inicio](Inicio)
+1. Información 
 
-## Body
+## [Acerca De](Acerca De)
 
-### Footer
+### [Contacto](Contacto)
